@@ -1,0 +1,10 @@
+<!doctype html>
+<html>
+<head><title>CSRF Error</title></head>
+<body>
+  <h1>❌ CSRF validation failed</h1>
+  <p>{{ reason }}</p>
+  <p>This request was rejected because it failed CSRF validation.</p>
+  <p><a href="{{ url_for('home') }}">Back to Home</a></p>
+</body>
+</html>
